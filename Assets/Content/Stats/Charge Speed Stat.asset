@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dd2b88e3906f8046a3763b090d3ff13, type: 3}
+  m_Name: Charge Speed Stat
+  m_EditorClassIdentifier: Assembly-CSharp::StatDefinition
+  statType: 1
+  icon: {fileID: 3031986240328215259, guid: 0f067bfec46e2734c983f3488077e8b1, type: 3}
+  localizedName: "\u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C \u0437\u0430\u0440\u044F\u0434\u043A\u0438"
+  localizedDescription: "\u043E\u043F\u0438\u0441\u0430\u043D\u0438\u0435 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u0438 \u0437\u0430\u0440\u044F\u0434\u043A\u0438"
+  useUpgradeProgressRequirement: 0
+  upgradeProgressRequirementStep: 10
+  maxLevel: 50
+  useLockLevelByGeneration: 1
+  stepMaxLevelPerGeneration: 10
+  useDeterminedPriceSteps: 0
+  determinedPriceSteps: []
+  generatedBasePrice: 50
+  generatedPowPriceGrowth: 1.15
+  roundingCeilNumbers: 3
+  displayBaseValue: 100
+  displaySuffix: '%'

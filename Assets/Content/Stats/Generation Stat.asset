@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dd2b88e3906f8046a3763b090d3ff13, type: 3}
+  m_Name: Generation Stat
+  m_EditorClassIdentifier: Assembly-CSharp::StatDefinition
+  statType: 0
+  icon: {fileID: -3790088705280406730, guid: 0f067bfec46e2734c983f3488077e8b1, type: 3}
+  localizedName: "\u043F\u043E\u043A\u043E\u043B\u0435\u043D\u0438\u0435"
+  localizedDescription: "\u043E\u043F\u0438\u0441\u0430\u043D\u0438\u0435 \u043F\u043E\u043A\u043E\u043B\u0435\u043D\u0438\u044F"
+  useUpgradeProgressRequirement: 1
+  upgradeProgressRequirementStep: 10
+  maxLevel: 5
+  useLockLevelByGeneration: 0
+  stepMaxLevelPerGeneration: 10
+  useDeterminedPriceSteps: 1
+  determinedPriceSteps:
+  - 10
+  - 1000
+  - 50000
+  - 999999
+  generatedBasePrice: 50
+  generatedPowPriceGrowth: 1.15
+  roundingCeilNumbers: 3
+  displayBaseValue: 1
+  displaySuffix: 

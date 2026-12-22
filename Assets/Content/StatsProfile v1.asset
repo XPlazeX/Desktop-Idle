@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1721ccbd2617764e9056ead0adb20b4, type: 3}
+  m_Name: StatsProfile v1
+  m_EditorClassIdentifier: Assembly-CSharp::StatsProfile
+  baseChargeSpeed: 1
+  baseEffectiveRange: 10
+  basePrepareSpeed: 1
+  basePassiveProduction: 0.1
+  baseEctoplasmMultiplier: 1
+  degradateRange: 1.5
+  degradatedShargeSpeedMultiplier: 0.1
+  basePrepareTime: 4
+  stepChargeSpeed: 1.1
+  stepEffectiveRange: 1.1
+  stepPrepareSpeed: 1.1
+  stepPassiveProduction: 1.1
+  stepEctoplasmMultiplier: 1.1
